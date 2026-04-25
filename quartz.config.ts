@@ -9,11 +9,11 @@ import * as Plugin from "./quartz/plugins"
 const config: QuartzConfig = {
   configuration: {
     pageTitle: "Quartz TestSite",
-    pageTitleSuffix: "",
+    pageTitleSuffix: "Charlie's Blog",
     enableSPA: true,
     enablePopovers: true,
     analytics: {
-      provider: "plausible",
+      provider: "null",
     },
     locale: "en-US",
     baseUrl: "gansemarsch.github.io/QuartzTest",
